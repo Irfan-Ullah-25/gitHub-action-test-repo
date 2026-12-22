@@ -8,4 +8,4 @@ jobs:
     steps:
       - name: say hello to everyone
         run: echo " hello dosto"
-        run: echo " kaese ho"
+        
