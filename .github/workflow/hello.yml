@@ -1,2 +1,15 @@
 #workflow name 
 name: Hello
+
+on:
+  workflow_dispatch:
+
+
+#jobs
+jobs:
+  say-hello:
+  runs-on: ubuntu-latest
+  steps:
+    - name: say hello to everyont 
+      run: echo "hello dosto"
+      
