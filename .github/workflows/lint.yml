@@ -1,1 +1,16 @@
+name: Lint-the-code
+on:
+  push:
+    paths:
+      -  'app.py'
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the code
+        uses: actions/checkout@v7
 
+      - name: install linter
+        run: pip install ruff
+      - name: run the linter
+        run: ruff check .
